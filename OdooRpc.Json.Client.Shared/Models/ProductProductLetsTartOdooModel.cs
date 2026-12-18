@@ -14,7 +14,7 @@ namespace OdooRpc.Json.Client.Shared.Models
     [JsonConverter(typeof(OdooModelConverter))]
     public class ProductProductLetsTartOdooModel : ProductProductOdooModel
     {
-        /// <summary>
+        /// <summary>           re
         /// buying_period_date_start — date de début de la période où l'article peut être commandé
         /// par les ateliers à Seneffe (= SalesFrom côté Lets.TART, catalogues 12/43).
         /// </summary>

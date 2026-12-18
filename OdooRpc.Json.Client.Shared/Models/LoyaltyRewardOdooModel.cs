@@ -34,6 +34,11 @@ namespace OdooRpc.Json.Client.Shared.Models
         [JsonProperty("reward_product_id")]
         public long? RewardProductId { get; set; }
 
+        // Produits au choix (récompense « multi-produits », ex. bougies d'une étiquette) ;
+        // contient aussi reward_product_id quand il n'y en a qu'un.
+        [JsonProperty("reward_product_ids")]
+        public long[] RewardProductIds { get; set; }
+
         [JsonProperty("reward_product_qty")]
         public double? RewardProductQty { get; set; }
     }
